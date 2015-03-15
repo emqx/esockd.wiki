@@ -23,10 +23,9 @@ esockd:open(echo, 5000, [
 allow/deny by API:
 
 ```
-esockd:allow({echo, 5000}, all).
-esockd:allow({echo, 5000}, "192.168.0.1/24").
 esockd:deny({echo, 5000}, all).
-esockd:deny({echo, 5000}, "10.10.0.0/16").
+esockd:allow({echo, 5000}, "192.168.0.1/24").
+esockd:deny({echo, 5000}, "192.168.1.1").
 ```
 
 ## esockd_access.erl
